@@ -56,23 +56,21 @@ STUDENT ID:
 
 ### 8. Create a branch for your repo and make a pull request
 
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/14.png)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/15.png)
 
-* Then i have compared the created branch with the master branch and created pull request to update the changes to the master branch.
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/16.png)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8-1.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/17.png)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8-2.PNG)
-
-* Then i have updated the master branch with the changes.
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8-3.PNG)
-
-* The updated changes can be seen in the master branch source folder as shown below:
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8-4.PNG)
-
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/18.png)
 
 ### 9. Create an issue and describe your pull request
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/19.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/20.png)
+
+
 ### 10. Sync both local repositories with the source and documentation folders with the remote repository
