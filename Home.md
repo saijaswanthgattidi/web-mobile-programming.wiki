@@ -17,16 +17,15 @@ STUDENT ID:
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/9.png)
 
 ### 3. Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository
-
-* I have added repository creation screenshot to the documentation folder and pushed the changes from local repository to remote repository.
  
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/3.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/9.png)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/3-1.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/10.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/11.png)
+
 
 ### 4. Create an HTML document named "index.html" and place it in the source folder
-
-* I have added index.html file to the Source folder and pushed the changes from local repository to remote repository.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/3-2.PNG)
 
