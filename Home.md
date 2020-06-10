@@ -8,10 +8,10 @@ STUDENT ID:
 
 ### 1. Show that you have WebStorm installed on your machine
 
+https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/1.png
 
 ### 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
-* I have created the repository in remote github and cloned it to the local machine. Then i have created source and documentation folders in the local desktop
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/2.PNG)
 
