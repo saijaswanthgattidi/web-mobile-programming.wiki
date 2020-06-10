@@ -27,13 +27,18 @@ STUDENT ID:
 
 ### 4. Create an HTML document named "index.html" and place it in the source folder
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/3-2.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/4.png)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/3-3.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/5.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/6.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/7.png)
+
 
 ### 5. Write about your repository in README.MD file
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/5.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/1.png)
 
 ### 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
