@@ -8,7 +8,6 @@ STUDENT ID:
 
 ### 1. Show that you have WebStorm installed on your machine
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/1.PNG)
 
 ### 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
