@@ -1,10 +1,10 @@
-Name:                                                                                            Class ID:
+Name:                                                                                            
 
-SAI JASWANTH GATTIDI                                                                              15
+SAI JASWANTH GATTIDI                                                                              
 
-STUDENT ID:
+Class ID:
 
-16290986
+15
 
 ### 1. Show that you have WebStorm installed on your machine
 
