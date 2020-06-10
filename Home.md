@@ -38,27 +38,24 @@ STUDENT ID:
 
 ### 5. Write about your repository in README.MD file
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/15.png)
 
 ### 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
-* First i have created a remote repository called 'WebMobile-2020Summer' then i have cloned the created remote repository to the local repository. 
-* Then i have added two more folders called 'Source' and 'Documentation' to the cloned repository. 
-* I have added screenshots to the documentation folder and index.html file to the source folder and pushed both the folders from local repository to the remote repository.
+* I have created a remote repository called 'Web-mobile-programming' then I have cloned the created remote repository to the local repository. 
+* Then I have added two more folders named as 'Source' and 'Documentation' to the cloned repository. 
+* I added screenshots to the documentation folder and index.html file to the source folder and pushed both the folders from local repository to the remote repository.
 
 ### 7. Fork any existing repository (Ex: https://github.com/angular/angular)
 
 * I have performed fork operation on existing 'angular' repository.
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/7.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/12.png)
 
-* The angular repository is added to my remote repository.
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/7-1.PNG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/13.png)
 
 ### 8. Create a branch for your repo and make a pull request
 
-* I have created a branch with name '1st_branch' then i have made changes to the code.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/8.PNG)
 
