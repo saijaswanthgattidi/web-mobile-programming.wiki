@@ -75,6 +75,8 @@ Class ID:
 
 ### 10. Sync both local repositories with the source and documentation folders with the remote repository
 
+* Here I have shown both the folders in local and remote repository.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/21.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/documentation/22.png)
