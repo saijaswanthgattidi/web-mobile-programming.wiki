@@ -80,6 +80,13 @@ Class ID:
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/14.png)
 
 
+3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+
+•Each color grid should be 70 × 70
+
+•The cube should be center-aligned
+
+•No mandatory of colors (you can choose colors of your like)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question3/1.png)
 
