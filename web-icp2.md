@@ -23,9 +23,20 @@ Class ID:
 
 •at least two div & span elements
 
-•at least four block and inline elements•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
+•at least four block and inline elements•images at appropriate locations in the HTML file and should be 
+
+clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
 
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
+
+* Created a index.html file and declared the document type and set the language of the document to English and the title for the document as 'IPL'.
+
+* Created the IPL webpage so that it contains the usage of paragraphs, headings, unordered list, ordered list, 
+div, span, block and inline elements.
+
+* The webpage contains inline elements in which when we click on a image it will redirect to the location of the image in the tab.
+
+* Then, finally I embedded a youtube video with controls like play and pause.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question1/1.png)
 
@@ -105,6 +116,8 @@ Class ID:
 •The cube should be center-aligned
 
 •No mandatory of colors (you can choose colors of your like)
+
+The following is the HTML output for the 'cube shaped colour grid' and is been performed using div,span elements.Here I have used CSS elements to make colour grid sizes as 70 x 70 and to centre-align of the cube and also been coloured to my interest.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question3/1.png)
 
