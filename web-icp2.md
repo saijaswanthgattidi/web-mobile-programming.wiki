@@ -6,14 +6,25 @@ Class ID:
 
 15
 
-### 1. Create an HTML document named "index.html".
+### HTML Task
 
-### 2.The page should contain 
+ 1. Create an HTML document named "index.html".
+
+ 2.The page should contain 
 
 •paragraphs
+
 •Headings
+
 •unordered list
-•ordered list•at least two div & span elements•at least four block and inline elements•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab•any relevant video/YouTube video. The video should have controls like play, pause, etc.
+
+•ordered list
+
+•at least two div & span elements
+
+•at least four block and inline elements•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
+
+•any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question1/1.png)
 
