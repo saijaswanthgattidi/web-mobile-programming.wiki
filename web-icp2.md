@@ -117,7 +117,11 @@ div, span, block and inline elements.
 
 •No mandatory of colors (you can choose colors of your like)
 
-The following is the HTML output for the 'cube shaped colour grid' and is been performed using div,span elements.Here I have used CSS elements to make colour grid sizes as 70 x 70 and to centre-align of the cube and also been coloured to my interest.
+* The following is the HTML output for the 'cube shaped colour grid' and is been performed using div,span elements.
+
+* Here I have used CSS elements to make colour grid sizes as 70 x 70.
+
+* To centre-align of the cube and also been coloured to my interest.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question3/1.png)
 
