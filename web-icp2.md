@@ -36,7 +36,7 @@ div, span, block and inline elements.
 
 * The webpage contains inline elements in which when we click on a image it will redirect to the location of the image in the tab.
 
-* Then, finally I embedded a youtube video with controls like play and pause.
+* Then, finally embedded a youtube video with controls like play and pause.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question1/1.png)
 
@@ -77,6 +77,11 @@ div, span, block and inline elements.
 
 2.As shown in the ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
+* Used the sample code provided in the class present in In-class folder.
+
+* Downlaoded the notification icon, profile picture and recently visited websites pictures and performed all the required changes like adding the notifications icon, adding the image of sign-in button and adding the recently opened tabs below the search bar of google.
+
+* Finally obtained the required webpage.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/1.png)
 
