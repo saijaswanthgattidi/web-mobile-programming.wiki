@@ -46,6 +46,24 @@ Class ID:
 
 1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
 
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/15.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/16.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/17.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/18.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/19.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/20.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/21.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/22.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP2/Documentation/question2/23.png)
+
 2.As shown in the ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
 
