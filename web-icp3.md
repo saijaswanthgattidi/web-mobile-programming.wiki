@@ -41,14 +41,9 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 
 **In the above question we are asked to develop a game named as rock paper & scissor by using the javascript.In the User 
-
- Interface I have given three images named as rock, paper, scissor and if the user clicks on particular image it compares
-
- with the computer generated image and shows the results whether we have won the game or we have lost it or if both the 
-
- user clicked and the computer randomly generated image is same,it returns the output as the game has drawn.**
-
-
+Interface I have given three images named as rock, paper, scissor and if the user clicks on particular image it compares
+with the computer generated image and shows the results whether we have won the game or we have lost it or if both the 
+user clicked and the computer randomly generated image is same,it returns the output as the game has drawn.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/1.png)
 
