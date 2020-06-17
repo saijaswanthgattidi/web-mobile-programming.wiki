@@ -6,6 +6,19 @@ Class ID:
 
 15
 
+Lesson Overview:
+It covers the basics of Bootstrap, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web 
+
+Design), and some JavaScript.
+
+Use Case Description:A basic Calculator that can perform all the arithmetic operations using necessaryJavaScript (loops, conditions, switch statements).
+
+Programming elements:Bootstrap, JavaScriptSource 
+
+Code: https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
+
+In Class Programming (ICP):
+
 1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
 
 a.Build the game of rock paper scissors using JavaScript
@@ -15,6 +28,8 @@ b.A basic UIwill be necessary
 c.Hint: You can use a randomnumber generatorand conditional statementsto build the application(by comparing the numbers)
 
 d.Example UI: 
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/1.png)
 
