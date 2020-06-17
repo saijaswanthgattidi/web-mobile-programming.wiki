@@ -10,7 +10,7 @@ Class ID:
 
 a.Build the game of rock paper scissors using JavaScript
 
-b.Abasic UIwill be necessary
+b.A basic UIwill be necessary
 
 c.Hint: You can use a randomnumber generatorand conditional statementsto build the application(by comparing the numbers)
 
