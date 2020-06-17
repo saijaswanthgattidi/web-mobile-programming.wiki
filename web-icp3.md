@@ -1,4 +1,4 @@
-**Name:   **                                                                                         
+**Name:**                                                                                         
 
 SAI JASWANTH GATTIDI                                                                              
 
@@ -36,7 +36,7 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 **c.Hint: You can use a randomnumber generatorand conditional statementsto build the application(by comparing the numbers)**
 
-**d.Example UI: **
+**d.Example UI:**
 
 
 
