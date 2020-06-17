@@ -113,6 +113,10 @@ is also changed to Arial.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/2.png)
 
+
+**These output screens displays the UI that creates responsiveness to the webpage and if we click on the app1 or app2 or app3 it redirects to the github link.**
+
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/3.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/4.png)
