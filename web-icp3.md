@@ -99,7 +99,13 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 **i.Mockup: Link to the mockup(in the case below image is not clear)** 
 
-**Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the font is also changed to Arial.**
+**Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are 
+
+asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the 
+
+size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the font 
+
+is also changed to Arial.**
 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/1.png)
