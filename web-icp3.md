@@ -22,7 +22,7 @@ conditions, switch statements).
 
 Bootstrap, JavaScriptSource 
 
-**Code: **
+**Code:**
 
 https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
