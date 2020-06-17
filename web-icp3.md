@@ -56,6 +56,8 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/7.png)
 
+**These are the Output screens that display whether we have won the game or we have lost it or it has been drawn.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/8.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/9.png)
@@ -85,7 +87,16 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 **h.They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.**
 
-**i.Mockup: Link to the mockup(in the case below image is not clear)**
+**i.Mockup: Link to the mockup(in the case below image is not clear)** 
+
+**Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are **
+
+**asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the **
+
+**size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the 
+
+font is also changed to Arial.**
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/1.png)
 
