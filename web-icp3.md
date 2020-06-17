@@ -40,7 +40,15 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 
 
-**In the above question we are asked to develop a game named as rock paper & scissor by using the javascript.In the User Interface I have given three images named as rock, paper, scissor and if the user clicks on particular image it compares with the computer generated image and shows the results whether we have won the game or we have lost it or if both the user clicked and the computer randomly generated image is same,it returns the output as the game has drawn.**
+**In the above question we are asked to develop a game named as rock paper & scissor by using the javascript.In the User 
+
+ Interface I have given three images named as rock, paper, scissor and if the user clicks on particular image it compares
+
+ with the computer generated image and shows the results whether we have won the game or we have lost it or if both the 
+
+ user clicked and the computer randomly generated image is same,it returns the output as the game has drawn.**
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/1.png)
 
@@ -57,6 +65,8 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/7.png)
 
 **These are the Output screens that display whether we have won the game or we have lost it or it has been drawn.**
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/8.png)
 
@@ -89,13 +99,7 @@ https://umkc.box.com/s/gwzq9qy30wswl52q1rmqzrokyb8hxjyy
 
 **i.Mockup: Link to the mockup(in the case below image is not clear)** 
 
-**Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are **
-
-**asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the **
-
-**size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the 
-
-font is also changed to Arial.**
+**Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the font is also changed to Arial.**
 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question2/1.png)
