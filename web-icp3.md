@@ -45,6 +45,8 @@ Interface I have given three images named as rock, paper, scissor and if the use
 with the computer generated image and shows the results whether we have won the game or we have lost it or if both the 
 user clicked and the computer randomly generated image is same,it returns the output as the game has drawn.**
 
+
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP3/documentation/question1/2.png)
@@ -94,12 +96,11 @@ user clicked and the computer randomly generated image is same,it returns the ou
 
 **i.Mockup: Link to the mockup(in the case below image is not clear)** 
 
+
+
 **Initially we have to download the starter code and we have to follow the TODO instuctions in index.html page and we are 
-
 asked to create responsive web page and the responsiveness of the webpage can be checked by increasing or decreasing the 
-
 size of the webpage.Based on the size of the webpage the display of the webpage represents the responsiveness,and the font 
-
 is also changed to Arial.**
 
 
