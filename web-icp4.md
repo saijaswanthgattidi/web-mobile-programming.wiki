@@ -56,4 +56,40 @@ Note: We have provided basic (HTML and CSS) code, you need to write JavaScript c
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/7.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/8.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/9.png)
+
+
+**2.GitHub User Finder:**
+Create an app which makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by username
+
+•Name of the user
+
+•The ID of the user
+
+•Profile picture
+
+•Link to the user's account
+
+Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/2.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/3.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/4.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/5.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/6.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/7.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/8.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/9.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/10.png)
