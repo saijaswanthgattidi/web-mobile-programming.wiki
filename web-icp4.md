@@ -42,3 +42,18 @@ Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
 
 Note: We have provided basic (HTML and CSS) code, you need to write JavaScript code
 
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/2.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/3.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/4.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/5.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/6.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/7.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/1.png)
