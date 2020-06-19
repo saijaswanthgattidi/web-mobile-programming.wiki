@@ -41,16 +41,25 @@ Look at the Image IandImage II for reference. When the user mouse hovers on the 
 Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
 
 Note: We have provided basic (HTML and CSS) code, you need to write JavaScript code
+ 
+**HTML:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/2.png)
 
+**CSS:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/3.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/4.png)
 
+**JS:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/5.png)
+
+
+**OUTPUTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question1/6.png)
 
@@ -74,9 +83,13 @@ Create an app which makes the call to the GitHub API (https://api.github.com/) a
 
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
+**HTML:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/2.png)
+
+**CSS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/3.png)
 
@@ -84,11 +97,17 @@ Note: There is no limit on details and creativity. You can add as many details a
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/5.png)
 
+**JS:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/6.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/7.png)
 
+**JQuery:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/8.png)
+
+**OUTPUTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/9.png)
 
