@@ -8,7 +8,7 @@ SAI JASWANTH GATTIDI
 
 **Lesson Overview:**
 
-We briefly look into object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery
+We briefly look into object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery.
 
 **Use Case Description:**
 
@@ -26,7 +26,7 @@ It introduces the useful concept of using APIs.
 
 **Programming elements:**
 
-JavaScript (OO), jQuery
+JavaScript (OO), jQuery.
 
 **Source Code:**
 
@@ -38,9 +38,9 @@ https://umkc.box.com/s/87klldrbf3t3lc3wd0rapmpz2ctmj0oh
 
 Look at the Image I and Image II for reference. When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. For example, when the mouse hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame, as shown in ImageII.
 
-Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
+**Code Reference**: https://codepen.io/saisrinarne/pen/RwbZdyy
 
-Note: We have provided basic (HTML and CSS) code, you need to write JavaScript code
+**Note**: We have provided basic (HTML and CSS) code, you need to write JavaScript code
 
 
 **In this program, when the user moves hover on the image, it should change the background of the empty frame with relevant images and text. Suppose, when mouse hovered on the first image in the Image I, it should changes the background image and text of the empty frame and similar to second and third image in Image I.**
@@ -87,7 +87,7 @@ Create an app which makes the call to the GitHub API (https://api.github.com/) a
 
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
-**In this program we are asked to create an app  which makes the call to the GitHub API (https://api.github.com/) and need to show details of the user such as Name of the user, ID of the user, profile picture, link to the user's account.If we give the user name in the text field then the name of the user, id of the user,Github Url, public repositories, followers, followers.**
+**In this program we are asked to create an app which makes the call to the GitHub API (https://api.github.com/) and need to show details of the user such as Name of the user, ID of the user, profile picture, link to the user's account.If we give the user name in the text field then the name of the user, id of the user, Github Url, public repositories, followers, following.**
 
 **HTML:**
 
