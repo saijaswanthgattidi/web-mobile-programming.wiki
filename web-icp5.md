@@ -8,7 +8,7 @@ SAI JASWANTH GATTIDI
 
 **Lesson Overview:**
 
-In this lesson, we are going to discussthe importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives)
+In this lesson, we are going to discuss the importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, Ng Modules, and directives)
 
 **Use Case Description:**
 
@@ -39,7 +39,11 @@ Develop a basic to-do list application using Angular (not AngularJS) elements wh
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Count down Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
 
 
-In this ICP we created a TODO application using angular(Not angular js) and we created TODO component using angular
+In this ICP we created a TODO application using angular(Not angular js) and we created TODO component using the following command: 
+
+**ng generate component todos** 
+
+and we included the todo component in the root component using the selector corresponding to the component.For countdown timer we implemented the event binding to display the timer for the user defined date.
 
 **HTML CODE:**
 
