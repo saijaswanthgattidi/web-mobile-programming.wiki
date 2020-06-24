@@ -22,7 +22,7 @@ Angular (components, string interpolation, property binding, event, and two-way 
 
 https://umkc.box.com/s/dezpuoxt3sdzl5ug1tlswlu4mbapv94l
 
-**Note: **
+**Note:**
 
 Install Node.js and Angular CLI before the class/executing the source code
 
