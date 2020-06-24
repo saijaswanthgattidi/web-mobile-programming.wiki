@@ -1,3 +1,39 @@
-Name: Sai Jaswanth Gattidi
+**Name:**                                                                                         
 
-Class Id: 15
+SAI JASWANTH GATTIDI                                                                              
+
+**Class ID:**
+
+15
+
+**Lesson Overview:**
+
+In this lesson, we are going to discussthe importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives)
+
+**Use Case Description:**
+
+Memory Game: Whenever matching tiles are selected, the user will get a congratulations message. Otherwise, the user will get a chance to try next time.
+
+**Programming elements:**
+
+Angular (components, string interpolation, property binding, event, and two-way data binding, Ng Modules, and directives)
+
+**Source Code:**
+
+https://umkc.box.com/s/dezpuoxt3sdzl5ug1tlswlu4mbapv94l
+
+**Note: **
+
+Install Node.js and Angular CLI before the class/executing the source code
+
+**In Class Programming (ICP):**
+
+There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.The below images are only for reference.
+
+**1.To-do application:**
+
+Develop a basic to-do list application using Angular (not AngularJS) elements which are discussed and used in Use Case.
+
+**2.Countdown Timer:**
+
+Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Countdown Timer is to provide a Page 2 of 3continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
