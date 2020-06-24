@@ -41,20 +41,21 @@ Develop a basic countdown timer application using Angular (not AngularJS)element
 
 In this ICP we created a TODO application using angular(Not angular js) and we created TODO component using angular
 
-HTML CODE:
+**HTML CODE:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/2.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/3.png)
 
-CSS CODE:
+**CSS CODE:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/4.png)
 
+**TYPE SCRIPT CODE:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/5.png)
-
-
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/6.png)
 
@@ -63,6 +64,8 @@ CSS CODE:
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/8.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/9.png)
+
+**OUTPUT:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/10.png)
 
