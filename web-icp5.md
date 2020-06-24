@@ -39,6 +39,8 @@ Develop a basic to-do list application using Angular (not AngularJS) elements wh
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Count down Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
 
 
+
+
 In this ICP we created a TODO application using angular(Not angular js) and we created TODO component using the following command: 
 
 **ng generate component todos** 
@@ -46,6 +48,8 @@ In this ICP we created a TODO application using angular(Not angular js) and we c
 and we included the todo component in the root component using the selector corresponding to the component.For countdown timer we implemented the event binding to display the timer for the user defined date.
 
 **HTML CODE:**
+
+Screenshots corresponds to the HTML code:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/1.png)
 
@@ -55,9 +59,13 @@ and we included the todo component in the root component using the selector corr
 
 **CSS CODE:**
 
+Screenshots corresponds to the CSS code:
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/4.png)
 
 **TYPESCRIPT CODE:**
+
+Screenshots corresponds to the Typescript code:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/5.png)
 
@@ -67,9 +75,13 @@ and we included the todo component in the root component using the selector corr
 
 **HTML CODE:**
 
+screenshots corresponds to the html code:
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/8.png)
 
 **TYPESCRIPT CODE:**
+
+screenshots corresponds to the typescript code:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/9.png)
 
