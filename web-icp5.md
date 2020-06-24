@@ -53,7 +53,7 @@ In this ICP we created a TODO application using angular(Not angular js) and we c
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/4.png)
 
-**TYPE SCRIPT CODE:**
+**TYPESCRIPT CODE:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/5.png)
 
@@ -61,7 +61,11 @@ In this ICP we created a TODO application using angular(Not angular js) and we c
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/7.png)
 
+**HTML CODE:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/8.png)
+
+**TYPESCRIPT CODE:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/9.png)
 
