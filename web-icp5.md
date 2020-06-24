@@ -28,7 +28,7 @@ Install Node.js and Angular CLI before the class/executing the source code
 
 **In Class Programming (ICP):**
 
-There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.The below images are only for reference.
+There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page. The below images are only for reference.
 
 **1.To-do application:**
 
@@ -36,7 +36,7 @@ Develop a basic to-do list application using Angular (not AngularJS) elements wh
 
 **2.Countdown Timer:**
 
-Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Count down Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
+Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of the Count down Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
 
 
 
@@ -45,11 +45,11 @@ In this ICP we created a TODO application using angular(Not angular js) and we c
 
 **ng generate component todos** 
 
-and we included the todo component in the root component using the selector corresponding to the component.For countdown timer we implemented the event binding to display the timer for the user defined date.
+and we included the todo component in the root component using the selector corresponding to the component. For the countdown timer, we implemented the event binding to display the timer for the user-defined date.
 
 **HTML CODE:**
 
-Screenshots corresponds to the HTML code:
+Screenshots correspond to the HTML code, In this, I have written logic for creating the tasks and events, assigned count down timer for the events.and also created tasks in the TODO application.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/1.png)
 
@@ -59,13 +59,13 @@ Screenshots corresponds to the HTML code:
 
 **CSS CODE:**
 
-Screenshots corresponds to the CSS code:
+Screenshots correspond to the CSS code, I have styled my Html page using this CSS code
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/4.png)
 
 **TYPESCRIPT CODE:**
 
-Screenshots corresponds to the Typescript code:
+Screenshots correspond to the Typescript code, as I am using the angular concept, I have written the code in the typescript as we go through the angular js we need to implement it using the Javascript.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/5.png)
 
@@ -75,13 +75,13 @@ Screenshots corresponds to the Typescript code:
 
 **HTML CODE:**
 
-screenshots corresponds to the html code:
+screenshots correspond to the Html code:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/8.png)
 
 **TYPESCRIPT CODE:**
 
-screenshots corresponds to the typescript code:
+screenshots correspond to the typescript code:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/9.png)
 
