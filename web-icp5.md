@@ -38,7 +38,8 @@ Develop a basic to-do list application using Angular (not AngularJS) elements wh
 
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Count down Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
 
-Below screenshots corresponds to the 
+HTML PAGE:
+In this ICP we created a 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP5/Documentation/2.png)
