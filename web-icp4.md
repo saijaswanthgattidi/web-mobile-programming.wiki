@@ -97,13 +97,13 @@ Note: There is no limit on details and creativity. You can add as many details a
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/3.png)
 
-**CSS:**
+**JS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/4.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/5.png)
 
-**JS:**
+**CSS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/6.png)
 
