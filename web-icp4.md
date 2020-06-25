@@ -95,9 +95,9 @@ Note: There is no limit on details and creativity. You can add as many details a
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/2.png)
 
-**CSS:**
-
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/3.png)
+
+**CSS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/4.png)
 
@@ -109,12 +109,14 @@ Note: There is no limit on details and creativity. You can add as many details a
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/7.png)
 
-**JQuery:**
-
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/8.png)
 
-**OUTPUTS:**
+**JQuery:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/9.png)
 
+**OUTPUTS:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/10.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP4/Documentation/question2/11.png)
