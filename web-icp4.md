@@ -87,7 +87,7 @@ Create an app which makes the call to the GitHub API (https://api.github.com/) a
 
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
-**In this program we are asked to create an app which makes the call to the GitHub API (https://api.github.com/) and need to show details of the user such as Name of the user, ID of the user, profile picture, link to the user's account.If we give the user name in the text field then the name of the user, id of the user, Github Url, public repositories, followers, following.**
+**In this program we are asked to create an app which makes the call to the GitHub API (https://api.github.com/) and need to show details of the user such as Name of the user, ID of the user, profile picture, link to the user's account.If we give the user name in the text field then the name of the user, id of the user, Github Url, public repositories, followers, following, country, location.**
 
 **HTML:**
 
