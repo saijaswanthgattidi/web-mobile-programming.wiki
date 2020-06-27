@@ -64,13 +64,13 @@ TYPESCRIPT FILE:
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/9.png)
 
-**CSS FILE:**
-
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/10.png)
 
-**TYPESCRIPT FILE:**
+**CSS FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/11.png)
+
+**TYPESCRIPT FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/12.png)
 
