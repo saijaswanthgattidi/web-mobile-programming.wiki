@@ -37,3 +37,37 @@ If possible, combine both the APIs in a single application. (Given starter code 
 **Note:** 
 
 You must use the Angular (not the AngularJS)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/1.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/2.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/3.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/4.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/5.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/6.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/7.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/8.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/9.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/10.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/11.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/12.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/13.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/14.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/15.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/16.png)
+
+![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/17.png)
