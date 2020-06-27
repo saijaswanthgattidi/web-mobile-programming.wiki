@@ -38,7 +38,7 @@ If possible, combine both the APIs in a single application. (Given starter code 
 
 You must use the Angular (not the AngularJS)
 
-TYPESCRIPT FILE:
+**TYPESCRIPT FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/1.png)
 
