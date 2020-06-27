@@ -76,7 +76,7 @@ You must use the Angular (not the AngularJS)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/13.png)
 
-** OUTPUTS:**
+**OUTPUTS:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/14.png)
 
