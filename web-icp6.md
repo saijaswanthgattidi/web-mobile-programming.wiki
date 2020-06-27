@@ -38,7 +38,11 @@ If possible, combine both the APIs in a single application. (Given starter code 
 
 You must use the Angular (not the AngularJS)
 
+TYPESCRIPT FILE:
+
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/1.png)
+
+**HTML FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/2.png)
 
@@ -46,9 +50,13 @@ You must use the Angular (not the AngularJS)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/4.png)
 
+**CSS FILE:**
+
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/5.png)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/6.png)
+
+**TYPESCRIPT FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/7.png)
 
@@ -56,13 +64,19 @@ You must use the Angular (not the AngularJS)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/9.png)
 
+**CSS FILE:**
+
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/10.png)
+
+**TYPESCRIPT FILE:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/11.png)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/12.png)
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/13.png)
+
+** OUTPUTS:**
 
 ![](https://raw.githubusercontent.com/saijaswanthgattidi/web-mobile-programming/master/ICP6/Documentation/14.png)
 
