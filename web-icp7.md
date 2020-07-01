@@ -51,3 +51,23 @@ Change the UI if you are going to use the given code
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
