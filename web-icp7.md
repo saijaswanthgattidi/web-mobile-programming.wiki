@@ -94,4 +94,10 @@ Change the UI if you are going to use the given code
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/26.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/21.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/27.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/28.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/29.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/30.png)
