@@ -44,30 +44,54 @@ Change the UI if you are going to use the given code
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/2.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/3.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/4.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/5.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/6.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/7.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/8.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/9.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/10.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/11.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/12.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/13.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/14.png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/15.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/16.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/17.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/18.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/19.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/20.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/21.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/22.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/23.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/24.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/25.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/26.png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/21.png)
