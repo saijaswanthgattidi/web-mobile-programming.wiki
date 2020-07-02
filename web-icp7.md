@@ -50,6 +50,7 @@ In this javascript file, I have updated the code in the Update and Delete Sectio
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/2.png)
 
+
 In this HTML file, these components used to edit the details corresponding to the user requirement.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/3.png)
@@ -58,7 +59,12 @@ In this HTML file, these components used to edit the details corresponding to th
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/5.png)
 
+In this CSS file, I have implemented this code in order to style the Html page.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/6.png)
+
+In this Typescript file, this component is used for editing the book details, as in the source code mentioned onFormSubmit redirects when the user clicks on the submit button in the source code.
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/7.png)
 
