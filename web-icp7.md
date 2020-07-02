@@ -6,23 +6,23 @@ SAI JASWANTH GATTIDI
 
 15
 
-**Lesson Overview:**
+## **Lesson Overview:**
 
  In this lesson, we are going to discuss MongoDB, Express.js, NodeJS, and MEAN stack.
 
-**Use Case Description:**
+## **Use Case Description:**
 
 Library Management System: The user can add and view the books from the collection of books in the library.
 
-**Programming elements:**
+## **Programming elements:**
 
  MongoDB, Express.js, Node.js and MEAN stack
 
-**Source Code:**
+## **Source Code:**
 
 https://umkc.box.com/s/krfazbaxrjs08uqvh8gclejxgpauku22
 
-**Instructions to execute Source Code:**
+## **Instructions to execute Source Code:**
 
 LibraryManagementSystem
 
@@ -34,11 +34,11 @@ LibraryManagementSystem
 
 **Step4**: Navigate to localhost (http://localhost:3000/) to display and interact with the application
 
-**In Class Programming (ICP)**: 
+## **In Class Programming (ICP)**: 
 
 In the above use case, implement update and delete functionality (user should able to update the book details and delete the book from the database)
 
-**Note**: 
+### **Note**: 
 
 Change the UI if you are going to use the given code
 
@@ -92,7 +92,7 @@ In this html file,
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/23.png)
 
-**OUTPUTS:**
+## **OUTPUTS:**
 
 The output screenshots are shown below:
 
@@ -104,7 +104,7 @@ The output screenshots are shown below:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/27.png)
 
-**DATABASE STORAGE:**
+## **DATABASE STORAGE:**
 
 In the database, it stores the information as shown below:
 
