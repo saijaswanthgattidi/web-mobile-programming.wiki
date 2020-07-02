@@ -1,8 +1,8 @@
-**Name:**                                                                                         
+# **Name:**                                                                                         
 
 SAI JASWANTH GATTIDI                                                                              
 
-**Class ID:**
+# **Class ID:**
 
 15
 
@@ -49,8 +49,7 @@ In this javascript file, I have updated the code in the Update and Delete Sectio
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/2.png)
 
-
-
+In this html file,
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/3.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/4.png)
@@ -107,7 +106,7 @@ The output screenshots are shown below:
 
 **DATABASE STORAGE:**
 
-In the database , it stores the information as shown below:
+In the database, it stores the information as shown below:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/28.png)
 
