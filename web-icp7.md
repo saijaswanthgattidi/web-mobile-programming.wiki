@@ -93,6 +93,10 @@ In this javascript file, I have updated the code in Update and Delete Section of
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/23.png)
 
+**OUTPUTS:**
+
+The output screenshots are shown below:
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/24.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/25.png)
@@ -100,6 +104,10 @@ In this javascript file, I have updated the code in Update and Delete Section of
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/26.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/27.png)
+
+**DATABASE STORAGE:**
+
+In the database , it stores the information as shown below:
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/28.png)
 
