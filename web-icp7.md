@@ -72,6 +72,9 @@ In this Typescript file, this component is used for editing the book details, as
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/9.png)
 
+In this index.html file, I have given a background image that displays on the web browser.
+
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/10.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/11.png)
