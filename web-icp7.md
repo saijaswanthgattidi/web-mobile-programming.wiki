@@ -43,7 +43,7 @@ In the above use case, implement update and delete functionality (user should ab
 Change the UI if you are going to use the given code
 
 
-In this javascript file, I have updated the code in Update and Delete Section of the source code.
+In this javascript file, I have updated the code in the Update and Delete Section of the source code.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/1.png)
 
