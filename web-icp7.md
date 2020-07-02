@@ -42,6 +42,7 @@ In the above use case, implement update and delete functionality (user should ab
 
 Change the UI if you are going to use the given code
 
+Initially, I have downloaded the MongoDB database that is used to store the data used in this application design.
 
 In this javascript file, I have updated the code in the Update and Delete Section of the source code.
 
@@ -49,7 +50,8 @@ In this javascript file, I have updated the code in the Update and Delete Sectio
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/2.png)
 
-In this html file,
+In this HTML file, these components used to edit the details corresponding to the user requirement.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/3.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP7/Documentation/4.png)
