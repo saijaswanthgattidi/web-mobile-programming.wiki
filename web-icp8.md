@@ -52,6 +52,9 @@ In this file, I have initialized some of the variables and flag(if false returns
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/2.png)
 
 
+**activity_main.xml:**
+
+ This XML file is used to design the user interface and background image can also be added from the local directory. 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/3.png)
 
@@ -60,6 +63,8 @@ In this file, I have initialized some of the variables and flag(if false returns
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/5.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/6.png)
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/7.png)
 
