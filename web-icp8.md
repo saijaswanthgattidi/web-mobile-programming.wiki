@@ -36,7 +36,12 @@ b. Create the 'LOGIN' button in login screen
 
 c. When clicked on 'LOGIN' button, the screen should navigate to welcome screen if the login credentials are valid otherwise app should display an appropriate message to the user
 
-d. Create the 'LOGOUT' button in welcome screen. When clicked on 'LOGOUT' button, the screen should navigate to login screen 
+d. Create the 'LOGOUT' button in the welcome screen. 
+
+e. When clicked on 'LOGOUT' button, the screen should navigate to the login screen.
+
+Here I have created a basic android application using the platform Android Studio. Where the user with valid credentials can only login to the mobile application. Initially, I have downloaded the source code from the given link and implemented the code for both the login page and the homepage using these java classes.
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/1.png)
 
