@@ -14,7 +14,7 @@ Android is a mobile platform/OS that uses a modified version of the Linux kernel
 
 Hello World program for AndroidOS
 
-## **Programming Elements: **
+## **Programming Elements:**
 
 Basics of Android (Activity)
 
@@ -24,7 +24,7 @@ https://umkc.box.com/s/gdhkllxu7dxu8nwgimqg1l3h42n2oyd8
 
 ## **In Class Programming:**
 
-**Simple Login: **
+**Simple Login:**
 
 Create a basic login application
 
@@ -37,3 +37,4 @@ b. Create the 'LOGIN' button in login screen
 c. When clicked on 'LOGIN' button, the screen should navigate to welcome screen if the login credentials are valid otherwise app should display an appropriate message to the user
 
 d. Create the 'LOGOUT' button in welcome screen. When clicked on 'LOGOUT' button, the screen should navigate to login screen 
+
