@@ -71,9 +71,17 @@ In this java file, I have written the code corresponding to the Logout button fr
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/7.png)
 
+**login_page.xml:**
+
+This XML file is also used for User Interface design where I have drag and drop one text view field and one button that refers to the logout.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/8.png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/9.png)
+
+**AndroidManifest.xml:**
+
+In this file, I have mentioned all the activities that include MainActivity.java functionalities and LoginPage.java functionality.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/10.png)
 
