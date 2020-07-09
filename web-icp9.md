@@ -26,7 +26,7 @@ https://umkc.box.com/s/ozrztfw97yhvtf549cdlihjsjbhj3n2a
 
 ## **In Class Programming:**
 
-**My Pizza: **
+**My Pizza:**
 
 **Pizza ordering app**
 
