@@ -85,7 +85,7 @@ In this file, I have mentioned all the activities that include MainActivity.java
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/10.png)
 
-**##OUTPUTS:**
+##**OUTPUTS:**
 
 These are the output screenshots corresponding to the simple mobile application.
 
