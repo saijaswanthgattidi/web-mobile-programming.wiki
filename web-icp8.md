@@ -40,6 +40,7 @@ d. Create the 'LOGOUT' button in the welcome screen.
 
 e. When clicked on 'LOGOUT' button, the screen should navigate to the login screen.
 
+
 Here I have created a basic android application using the platform Android Studio. Where the user with valid credentials can only login to the mobile application. Initially, I have downloaded the source code from the given link and implemented the code for both the login page and the homepage using these java classes.
 
 
@@ -64,7 +65,9 @@ In this file, I have initialized some of the variables and flag(if false returns
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/6.png)
 
+**LoginPage.java:**
 
+In this java file, I have written the code corresponding to the Logout button from the XML file and if the logout button is clicked it redirects to the original login page.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP8(mobile)/Documentation/7.png)
 
