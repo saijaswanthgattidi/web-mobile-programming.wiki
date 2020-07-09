@@ -1,20 +1,32 @@
-Lesson Overview:
+# **Name:**                                                                                         
+
+SAI JASWANTH GATTIDI                                                                              
+
+# **Class ID:**
+
+15
+
+## **Lesson Overview:**
 
 Android is a mobile platform/OS that uses a modified version of the Linux kernel. It was initially developed by Android Inc., a firm later purchased by Google. It allows developers to write managed code in the Java language, controlling the device via Google-developed Java libraries. Today, we will learn how to create, build, run and debug a program in AndroidStudio.
 
-Use Case Description:
+## **Use Case Description:**
 
 Hello World program for AndroidOS
 
-Programming Elements: 
+## **Programming Elements: **
 
 Basics of Android (Activity)
 
-Source Code:https://umkc.box.com/s/gdhkllxu7dxu8nwgimqg1l3h42n2oyd8
+## **Source Code:**
 
-In Class Programming:
+https://umkc.box.com/s/gdhkllxu7dxu8nwgimqg1l3h42n2oyd8
 
-Simple Login: Create a basic login application
+## **In Class Programming:**
+
+**Simple Login: **
+
+Create a basic login application
 
 Understand the starter code given for text view, button view and make a simple login application with the following requirements.
 
