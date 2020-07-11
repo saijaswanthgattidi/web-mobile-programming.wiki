@@ -60,7 +60,27 @@ Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Lay
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(2).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(3).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(4).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(5).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(6).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(7).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(8).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(9).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(10).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(11).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(12).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
 
@@ -81,4 +101,17 @@ Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Lay
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
 
