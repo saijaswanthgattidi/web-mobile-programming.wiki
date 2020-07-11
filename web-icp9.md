@@ -45,3 +45,40 @@ e. When clicked on 'GO TO ORDER' button, the screen should navigate back to orde
 f. When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
 
 Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Layouts for completing the task. And include an appropriate icon for the app
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+
