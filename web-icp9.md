@@ -114,9 +114,13 @@ In this ICP, I have asked to create a pizza ordering app with two options for th
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(29).png)
 
+## **activity_sum_page.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(30).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(31).png)
+
+## **SumPage.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(32).png)
 
