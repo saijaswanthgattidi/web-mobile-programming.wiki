@@ -32,19 +32,23 @@ https://umkc.box.com/s/ozrztfw97yhvtf549cdlihjsjbhj3n2a
 
 1. Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements. 
 
-a. The main activity should look as below (make suitable changes for the pizza ordering app!).
+ a. The main activity should look as below (make suitable changes for the pizza ordering app!).
 
-b. Add two more options for the toppings. 
+ b. Add two more options for the toppings. 
 
-c. Create the 'ORDER' and 'SUMMARY' buttons beside each other.
+ c. Create the 'ORDER' and 'SUMMARY' buttons beside each other.
 
-d. When clicked on 'SUMMARY' button, the summary should display in a new activity in a List View
+ d. When clicked on 'SUMMARY' button, the summary should display in a new activity in a List View
 
-e. When clicked on 'GO TO ORDER' button, the screen should navigate back to order screen
+ e. When clicked on 'GO TO ORDER' button, the screen should navigate back to order screen
 
-f. When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
+ f. When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
 
 Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Layouts for completing the task. And include an appropriate icon for the app
+
+In this ICP, I have asked to create a pizza ordering app with two options for the toppings and asked to create two buttons i.e., order and summary buttons beside each other. When we clicked on the summary button, it should display in a new activity in a list view and clicking on the go to order button, it should navigate back to the order screen. When we clicked on the order button it should send an email with summary of the order should be displayed.
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
 
