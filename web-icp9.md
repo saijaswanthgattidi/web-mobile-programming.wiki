@@ -48,19 +48,7 @@ Note: Use Image, Button, Spinner, Checkbox, Radio Views, and Relative/Linear Lay
 
 In this ICP, I have asked to create a pizza ordering app with two options for the toppings and asked to create two buttons i.e., order and summary buttons beside each other. When we clicked on the summary button, it should display in a new activity in a list view and clicking on the go to order button, it should navigate back to the order screen. When we clicked on the order button it should send an email with summary of the order should be displayed.
 
-
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
+## **activity_main.xml:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(1).png)
 
@@ -80,7 +68,11 @@ In this ICP, I have asked to create a pizza ordering app with two options for th
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(9).png)
 
+## **MainActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(10).png)
+
+
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(11).png)
 
