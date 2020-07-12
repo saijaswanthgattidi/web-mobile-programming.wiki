@@ -126,9 +126,15 @@ In this ICP, I have asked to create a pizza ordering app with two options for th
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(33).png)
 
+## **AndroidManifest.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(34).png)
 
+## **strings.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(35).png)
+
+## **OUTPUTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP9(mobile)/Documentation/Screenshot%20(36).png)
 
