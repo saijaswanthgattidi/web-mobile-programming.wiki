@@ -35,3 +35,27 @@ Create a mobile application with the following requirements.
 2. On clicking any item Earthquake, the user must be directed to the webpage of USGS which contains further information about the earthquake in the web browser. 
 
 3. Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality.
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(44).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(45).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(46).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(47).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(48).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(49).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(50).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(51).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(52).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(53).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(54).png)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(55).png)
