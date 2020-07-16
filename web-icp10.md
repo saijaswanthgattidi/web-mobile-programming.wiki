@@ -36,7 +36,15 @@ Create a mobile application with the following requirements.
 
 3. Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality.
 
+//TODO: 1. Create a URL from the request URL string and make a GET request to it
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(44).png)
+
+//TODO: 2. Read from the Url Connection and store it as a string(JSON response)
+
+/*TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of
+                        "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them
+                        Add each earthquake object to the list(earthquakes) and return it. */
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(45).png)
 
