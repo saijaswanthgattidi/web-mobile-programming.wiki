@@ -58,9 +58,11 @@ Create a mobile application with the following requirements.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(50).png)
 
-<!--TODO 5: Add internet permission-->
+!--TODO 5: Add internet permission--
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(51).png)
+
+**OUTPUTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(52).png)
 
