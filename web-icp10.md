@@ -42,9 +42,7 @@ Create a mobile application with the following requirements.
 
 //TODO: 2. Read from the Url Connection and store it as a string(JSON response)
 
-/*TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of
-                        "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them
-                        Add each earthquake object to the list(earthquakes) and return it. */
+/*TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of "mag", "place", "time","URL"for every earthquake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it. */
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(45).png)
 
