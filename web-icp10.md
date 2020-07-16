@@ -52,6 +52,8 @@ Create a mobile application with the following requirements.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(48).png)
 
+//TODO: 4. Create a new intent to view the earthquake URI.Send the intent to launch a new activity
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(49).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(50).png)
