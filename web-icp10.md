@@ -36,13 +36,13 @@ Create a mobile application with the following requirements.
 
 3. Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality.
 
-//TODO: 1. Create a URL from the request URL string and make a GET request to it
+**//TODO: 1. Create a URL from the request URL string and make a GET request to it**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(44).png)
 
-//TODO: 2. Read from the Url Connection and store it as a string(JSON response)
+**//TODO: 2. Read from the Url Connection and store it as a string(JSON response)**
 
-/*TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of "mag", "place", "time","URL"for every earthquake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it. */
+**//TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of "mag", "place", "time", "URL" for every earthquake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it. //**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(45).png)
 
@@ -50,7 +50,7 @@ Create a mobile application with the following requirements.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(47).png)
 
-//TODO: 4. Create a new intent to view the earthquake URI.Send the intent to launch a new activity
+**//TODO: 4. Create a new intent to view the earthquake URI. Send the intent to launch a new activity**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(48).png)
 
@@ -58,11 +58,11 @@ Create a mobile application with the following requirements.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(50).png)
 
-!--TODO 5: Add internet permission--
+**//TODO 5: Add internet permission**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(51).png)
 
-**OUTPUTS:**
+## **OUTPUTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(52).png)
 
