@@ -64,9 +64,15 @@ Create a mobile application with the following requirements.
 
 ## **OUTPUTS:**
 
+For this application, I have given Icon for the application by using the image asset in the res folder.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(52).png)
 
+Below are the screenshots regarding the list of earthquakes that happened at that particular instant of time.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(53).png)
+
+When I click on any of the items in the list. It will redirect to the USGS website and displays information regarding the earthquake.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(54).png)
 
