@@ -40,7 +40,7 @@ c.Reference: https://developers.google.com/maps/documentation/android-api/curren
 
 Modify the CameraActivityclass to capture the image.
 
-**3.Audio (microphone): **
+**3.Audio (microphone):**
 
 Modify the AudioRecordingActivityclass to record and reply to the audio.
 
