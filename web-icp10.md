@@ -38,11 +38,15 @@ Create a mobile application with the following requirements.
 
 **//TODO: 1. Create a URL from the request URL string and make a GET request to it**
 
+In this TODO, I was asked to create a URL from the request URL string and we need to make a GET request to it.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(44).png)
 
 **//TODO: 2. Read from the Url Connection and store it as a string(JSON response)**
 
 **//TODO: 3. Parse the JSON response string obtained in step 2 above into JSONObject to extract the values of "mag", "place", "time", "URL" for every earthquake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it. //**
+
+In the above TODO lists mentioned, we have to read from the URL connection and store it as a string(JSON response) and parse the JSON Response string obtained in step 2 above into JSONObject to extract the values of "mag", "place", "time", "URL" for every earthquake and create corresponding earthquake objects with them add each earthquake object to the list(earthquakes) and return it.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(45).png)
 
@@ -52,6 +56,8 @@ Create a mobile application with the following requirements.
 
 **//TODO: 4. Create a new intent to view the earthquake URI. Send the intent to launch a new activity**
 
+Here we have to create a new intent to view the earthquake URI and send the intent to launch a new activity.
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(48).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(49).png)
@@ -59,6 +65,8 @@ Create a mobile application with the following requirements.
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(50).png)
 
 **//TODO 5: Add internet permission**
+
+Finally, we have to add the internet permissions.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP10(mobile)/Documentation/Screenshot%20(51).png)
 
