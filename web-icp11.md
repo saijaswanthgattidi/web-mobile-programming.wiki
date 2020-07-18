@@ -104,24 +104,22 @@ Modify the StorageActivityclass to store and display the stored text.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(96).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(97).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(98).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(99).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(100).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(101).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(102).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(103).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(104).png)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
-
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(95).png)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(105).png)
