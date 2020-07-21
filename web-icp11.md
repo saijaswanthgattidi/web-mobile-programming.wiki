@@ -48,13 +48,19 @@ Modify the AudioRecordingActivityclass to record and reply to the audio.
 
 Modify the StorageActivityclass to store and display the stored text.
 
+## **MainActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(68).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(69).png)
 
+## **CameraActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(70).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(71).png)
+
+## **RecordingActivity.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(72).png)
 
@@ -65,6 +71,8 @@ Modify the StorageActivityclass to store and display the stored text.
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(75).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(76).png)
+
+## **StorageActivity.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(77).png)
 
