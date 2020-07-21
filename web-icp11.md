@@ -82,11 +82,15 @@ Modify the StorageActivityclass to store and display the stored text.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(80).png)
 
+## **StorageActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(81).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(82).png)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(83).png)
+
+## **activity_main.xml:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP11(mobile)/Documentation/Screenshot%20(84).png)
 
