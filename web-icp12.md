@@ -280,7 +280,5 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/55.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/56.JPG)
-
 
 
