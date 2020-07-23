@@ -218,18 +218,25 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/46.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/47.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/48.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/49.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/50.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/51.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/52.JPG)
 
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/53.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/54.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/55.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/56.JPG)
 
 
 
