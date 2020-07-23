@@ -54,22 +54,76 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/2.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/3.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/4.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/5.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/6.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/7.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/8.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/9.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/10.JPG)
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/11.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/12.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/13.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/14.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/15.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/16.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/17.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/18.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/19.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/20.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/21.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/22.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/23.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/24.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/25.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/26.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/27.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/28.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/29.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/30.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/31.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/32.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/33.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/34.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/35.JPG)
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/36.JPG)
+
+# **FIREBASE SOURCE CODE:**
+
+
