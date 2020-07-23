@@ -146,9 +146,13 @@ As the app has google-services.json from another user having an unpaid account, 
 
 # **FIREBASE SOURCE CODE:**
 
+## **ForgotPasswordActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/1.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/2.JPG)
+
+## **HomeActivity.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/3.JPG)
 
@@ -164,6 +168,8 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/9.JPG)
 
+## **LoginActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/10.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/11.JPG)
@@ -173,6 +179,8 @@ As the app has google-services.json from another user having an unpaid account, 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/13.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/14.JPG)
+
+## **SignUpActivity.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/15.JPG)
 
@@ -190,9 +198,15 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/22.JPG)
 
+## **User.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/23.JPG)
 
+## **WelcomeActivity.java:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/24.JPG)
+
+## **activity_forgot_password.xml:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/25.JPG)
 
@@ -202,6 +216,8 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/28.JPG)
 
+## **activity_home.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/29.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/30.JPG)
@@ -209,6 +225,8 @@ As the app has google-services.json from another user having an unpaid account, 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/31.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/32.JPG)
+
+## **activity_login.xml:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/33.JPG)
 
@@ -220,6 +238,8 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/37.JPG)
 
+## **activity_signup.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/38.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/39.JPG)
@@ -228,9 +248,13 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/41.JPG)
 
+## **activity_welcome.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/42.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/43.JPG)
+
+## **OUTPUT SCREENSHOTS:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/44.JPG)
 
