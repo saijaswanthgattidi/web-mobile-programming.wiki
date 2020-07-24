@@ -48,7 +48,7 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 **editor = preferences.edit();**
 
-**editor.putString(NAME,<extracted name>).apply();//private static final String **
+**editor.putString(NAME,<extracted name>).apply();//private static final String**
 
 **NAME = "name";**
 
