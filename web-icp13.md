@@ -100,9 +100,12 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ## **OUTPUT SCREENSHOTS:**
 
+**I have added icon to my medical assistant application.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/1.jpg)
 
 **As soon as the app opens, it should say hello**
+
 **We were asked to display a message(Hello) from the assistant as soon as we open the application. The corresponding code is added to the MainActivity.java file.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/2.jpg)
@@ -115,7 +118,7 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 **Then the user clicks on the mic button to say, "My name is" +. Also, show the name on the screen**
 
-**When the assistant asks for the user name the user need to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen**
+**When the assistant asks for the user name the user needs to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen**
 
 **Q: I am not feeling good. What should I do?**
 
@@ -133,12 +136,18 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/6.jpg)
 
-Q: What time is it?
+**Q: What time is it?**
 
-A: The time is +
+**A: The time is +**
 
-When the users ask what time is it then the assistant will reply back with the current time.
+**When the users ask what time is it then the assistant will reply back with the current time.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/7.jpg)
+
+**Q: What medicines should I take?**
+
+**A: I think you have a fever. Please take this medicine.**
+
+**When the user asks what medicines should I take then the assistant will reply back as: I think you have a fever. Please take this medicine.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/8.jpg)
