@@ -52,7 +52,17 @@ As the app has google-services.json from another user having an unpaid account, 
 
 # **SQLite SOURCE CODE:**
 
+***This ICP involves the usage of the SQLite database which is an open-source embedded database. We were provided with the source code for an application that contains Employee and Employer activity.**
+
+***The Employer activity consists of the fields like Company Name, Description, and the Established date and the Employee activity consists of the fields like Employee first name, Last name, DOB, Job Role, Joining Date, and Company Name.**
+
+***The below is the source code for the EmployerActivity.java class. I have added the delete from DB() function in order to delete the records from the database.**
+
+***Created an instance for the database and used the Where clause to select the record to be deleted and after deleting the record an appropriate message is displayed on the screen.**
+
 ## **EmployeeActivity.java:**
+
+Created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
 
@@ -124,6 +134,12 @@ As the app has google-services.json from another user having an unpaid account, 
 
 # **OUTPUT SCREENSHOTS:**
 
+**The home page of the application consists of Employee Activity and Employer Activity buttons. When we click on the Employer Activity button then it will get redirected to the Employer Portal.**
+
+**Here we need to fill in the details if we miss any of the fields then the data cannot be saved to the database. After filling all the fields then we need to click on the save button to save the record to the database.**
+
+**Then we can click on the search button to view the data saved to the database in the list view. When we click on the delete button the data will be deleted from the database and nothing will be displayed in the List view.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/27.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/28.JPG)
@@ -145,6 +161,12 @@ As the app has google-services.json from another user having an unpaid account, 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/36.JPG)
 
 # **FIREBASE SOURCE CODE:**
+
+**Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.**
+
+**Added Logout Feature to the application.**
+
+**In the HomeActivity.java file i have added the functionality for Logout button. When we click on the logout button we will get redirected from home page to sign in page.**
 
 ## **ForgotPasswordActivity.java:**
 
@@ -255,6 +277,8 @@ As the app has google-services.json from another user having an unpaid account, 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/43.JPG)
 
 ## **OUTPUT SCREENSHOTS:**
+
+The below are the output screenshots of the application. The home page of the application consists of two buttion 'signin' and 'signup'. Already registered users can directly login into the application using their credentials and new users need to click on the signup button here.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/44.JPG)
 
