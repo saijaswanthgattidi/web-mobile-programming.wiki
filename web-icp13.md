@@ -102,7 +102,12 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/1.jpg)
 
+**As soon as the app opens, it should say hello**
+**We were asked to display a message(Hello) from the assistant as soon as we open the application. The corresponding code is added to the MainActivity.java file.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/2.jpg)
+
+**Then the user clicks on the mic button to say hello. Once the user said hello, the app should speak, "what is your name?"**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/3.jpg)
 
