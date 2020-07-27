@@ -70,7 +70,13 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 **system.out.println("The time is " + sdfDate.format(now));**
 
+**The below is the source code for the application where I have used the source code of speech to text use cases and made the required changes to complete the application.**
+
+**It contains all the functionalities. The onInIt function displays hello, whenever the app is loaded, whereas the start voice input displays the google Speech-to-text prompt and starts recognizing the voice, and the last function is to display the text on the screen.**
+
 ## **MainActivity.java:**
+
+**This is the java file regarding the application medical assistant.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/1.JPG)
 
@@ -82,11 +88,15 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ## **activity_main.xml:**
 
+**Below is the XML file corresponding to the MainActivity.java file where I have aligned all the buttons properly which are to be displayed on the front end of the application.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/5.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/6.JPG)
 
 ## **AndroidManifest.xml:**
+
+**Below AndroidManifest.xml file I have added permission to record the audio which is used for the microphone.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/7.JPG)
 
