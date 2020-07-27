@@ -70,6 +70,7 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 **system.out.println("The time is " + sdfDate.format(now));**
 
+## **MainActivity.java:**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/1.JPG)
 
@@ -79,9 +80,13 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/4.JPG)
 
+## **activity_main.xml:**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/5.JPG)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/6.JPG)
+
+AndroidManifest
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/7.JPG)
 
