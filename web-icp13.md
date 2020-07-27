@@ -107,11 +107,15 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/2.jpg)
 
-**Then the user clicks on the mic button to say hello. Once the user said hello, the app should speak, "what is your name?"**
-
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/3.jpg)
 
+**Then the user clicks on the mic button to say hello. Once the user said hello, the app should speak, "what is your name?"**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/4.jpg)
+
+**Then the user clicks on the mic button to say, "My name is" +. Also, show the name on the screen**
+
+**When the assistant asks for the user name the user need to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/5.jpg)
 
