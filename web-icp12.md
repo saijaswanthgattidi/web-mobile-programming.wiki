@@ -62,7 +62,7 @@ As the app has google-services.json from another user having an unpaid account, 
 
 ## **EmployeeActivity.java:**
 
-Created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.
+***Created instances for the database and used the Where clause to select the record to be deleted or updated and after performing the operation on the record an appropriate message is displayed on the screen.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/1.JPG)
 
@@ -134,11 +134,11 @@ Created instances for the database and used the Where clause to select the recor
 
 # **OUTPUT SCREENSHOTS:**
 
-**The home page of the application consists of Employee Activity and Employer Activity buttons. When we click on the Employer Activity button then it will get redirected to the Employer Portal.**
+***The home page of the application consists of Employee Activity and Employer Activity buttons. When we click on the Employer Activity button then it will get redirected to the Employer Portal.**
 
-**Here we need to fill in the details if we miss any of the fields then the data cannot be saved to the database. After filling all the fields then we need to click on the save button to save the record to the database.**
+***Here we need to fill in the details if we miss any of the fields then the data cannot be saved to the database. After filling all the fields then we need to click on the save button to save the record to the database.**
 
-**Then we can click on the search button to view the data saved to the database in the list view. When we click on the delete button the data will be deleted from the database and nothing will be displayed in the List view.**
+***Then we can click on the search button to view the data saved to the database in the list view. When we click on the delete button the data will be deleted from the database and nothing will be displayed in the List view.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/SQLite/27.JPG)
 
@@ -162,11 +162,11 @@ Created instances for the database and used the Where clause to select the recor
 
 # **FIREBASE SOURCE CODE:**
 
-**Firebase is a service designed for real time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.**
+***Firebase is a service designed for real-time collaborative applications. In this ICP we were asked to add either 'logout' or 'delete' feature to the application.**
 
-**Added Logout Feature to the application.**
+***Added Logout Feature to the application.**
 
-**In the HomeActivity.java file i have added the functionality for Logout button. When we click on the logout button we will get redirected from home page to sign in page.**
+***In the HomeActivity.java file I have added the functionality for the Logout button. When we click on the logout button we will get redirected from the home page to sign in page.**
 
 ## **ForgotPasswordActivity.java:**
 
@@ -278,7 +278,7 @@ Created instances for the database and used the Where clause to select the recor
 
 ## **OUTPUT SCREENSHOTS:**
 
-The below are the output screenshots of the application. The home page of the application consists of two buttion 'signin' and 'signup'. Already registered users can directly login into the application using their credentials and new users need to click on the signup button here.
+***Below are the output screenshots of the application. The home page of the application consists of two button 'signin' and 'signup'. Already registered users can directly login into the application using their credentials and new users need to click on the signup button here.**
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP12(mobile)/Documentation/Firebase/44.JPG)
 
