@@ -125,7 +125,19 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/5.jpg)
 
+**Q: Thank you, my Medical Assistant**
+
+**A: Thank you too + + Take care**
+
+**When the user says Thank you then the assistant will reply back with thank you too along with our name as shown below.**
+
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/6.jpg)
+
+Q: What time is it?
+
+A: The time is +
+
+When the users ask what time is it then the assistant will reply back with the current time.
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/7.jpg)
 
