@@ -117,13 +117,13 @@ https://umkc.box.com/s/qtuzr2vdw5bic4t0ess48trt7yvu4bm4
 
 **When the assistant asks for the user name the user need to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen**
 
-![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/5.jpg)
-
 **Q: I am not feeling good. What should I do?**
 
 **A: I can understand. Please tell your symptoms in short.**
 
 **When the user says I'm not feeling good then the assistant will reply back with a message as: I can understand. Please tell your symptoms in short.**
+
+![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/5.jpg)
 
 ![](https://github.com/saijaswanthgattidi/web-mobile-programming/blob/master/ICP13(mobile)/Documentation/OUTPUTS/6.jpg)
 
